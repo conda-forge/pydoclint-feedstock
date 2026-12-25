@@ -2,15 +2,15 @@ schema_version: 1
 
 context:
   name: pydoclint
-  version: "0.12.0"
+  version: "0.12.1"
 
 package:
   name: ${{ name|lower }}
   version: ${{ version }}
 
 source:
-  url: https://files.pythonhosted.org/packages/9b/f7/ae03ad83f47dfee8a468544e4b77b254940299b15f9710e00450a5034729/pydoclint-${{ version }}.tar.gz
-  sha256: ac061ae24381547e41d5a45044a1f88c87a54541b67ec959bd5160c69256482c
+  url: https://files.pythonhosted.org/packages/da/47/b2cf8b87fedd344050d0410bcf6193d3055e77d9a1eb85a3e57272b9f2ee/pydoclint-${{ version }}.tar.gz
+  sha256: 57db9d1cb6adcca5abc861b56bb0acefbf4fe49346ef15b28f9dfff3e641bc9e
 
 build:
   number: 0
